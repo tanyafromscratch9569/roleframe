@@ -1,0 +1,6 @@
+{
+  "name": "RoleFrame",
+  "description": "Transform one photo into five realistic, humanized portraits across different professions with instant save and share.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
